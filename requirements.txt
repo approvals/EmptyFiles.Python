@@ -2,3 +2,5 @@ pytest
 approvaltests
 setuptools
 requests
+mypy
+types-requests
