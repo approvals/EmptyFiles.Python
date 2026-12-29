@@ -31,3 +31,6 @@ jobs:
       - name: Test
         run: |
           python -m pytest
+      - name: Type check
+        run: |
+          python -m mypy .
