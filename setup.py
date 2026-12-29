@@ -17,6 +17,7 @@ setup(
     python_requires=">=3.7.1",
     install_requires=["requests"],
     packages=find_packages(exclude=["tests*"]),
+    package_data={"empty_files": ["py.typed"]},
     long_description=(HERE / "README.md").read_text(),
     long_description_content_type="text/markdown",
     classifiers=[
